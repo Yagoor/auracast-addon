@@ -95,7 +95,7 @@ jobs:
       # `community` is left at its default: that branch demands a version of `dev` and a
       # build.json, and this add-on has a real version and a prebuilt image.
       - name: Lint the add-on manifest
-        uses: frenck/action-addon-linter@v2.21.2
+        uses: frenck/action-addon-linter@v2.21.3
         with:
           path: ./auracast
 
